@@ -1,2 +1,11 @@
-# trytofix
-new branch ie created
+# GitHub Flow Practice
+
+This repository is created to practise Git and GitHub.
+
+## What I am learning
+
+- Git branches
+- Git commits
+- Pull requests
+- GitHub Flow
+- Git Flow
