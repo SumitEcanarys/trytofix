@@ -9,3 +9,6 @@ This repository is created to practise Git and GitHub.
 - Pull requests
 - GitHub Flow
 - Git Flow
+
+
+forking from another account
